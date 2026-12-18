@@ -14,6 +14,11 @@ I founded [PAD Management Group LLC](https://padmanagementgroup.com), the Los An
 - AI assistants with clear limits on what they can do
 - The servers and monitoring that keep it all running
 
+### Personal projects
+
+- **[PAD Clubhouse](https://padclubhouse.com)** is the home of our fantasy football league, with standings, results and a weekly report. I also built the bot that posts Yahoo scores and transactions to our Discord.
+- **NextChapter** is a private workspace for college applications, built around a writing studio.
+
 Most of this code runs live businesses, so the repositories are private.
 
 [padilla.dev](https://padilla.dev) · [padmanagementgroup.com](https://padmanagementgroup.com) · [LinkedIn](https://www.linkedin.com/in/sergio-padilla-llc/)
